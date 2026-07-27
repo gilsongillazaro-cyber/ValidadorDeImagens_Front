@@ -1,0 +1,155 @@
+.App {
+  width: 100%;
+  min-height: 100vh;
+}
+.container {
+  width: 100%;
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-direction: column;
+}
+.container h2 {
+  width: 100%;
+  text-transform: uppercase;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  padding-inline: 4%;
+  font-size: 3rem;
+}
+.cont {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding-inline: 3%;
+  gap: 20px;
+}
+.cont img {
+  border-radius: 15pt;
+  object-fit: cover;
+  background: linear-gradient(90deg, #2a2a2a 25%, #3a3a3a 50%, #2a2a2a 75%);
+  background-size: 500% 100%;
+  height: 100%;
+  border: none;
+  outline: none;
+  width: 50%;
+  animation: ani 1.3s linear infinite;
+}
+@keyframes ani {
+  0% {
+    background-position: 0%;
+  }
+  100% {
+    background-position: 100%;
+  }
+}
+.cont div {
+  height: 100%;
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  text-transform: capitalize;
+  font-weight: bold;
+  justify-content: space-around;
+}
+.cont div form {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 100%;
+  height: 100px;
+  gap: 10px;
+}
+.cont div form button {
+  width: 50%;
+  border-radius: 20pt;
+  height: 50px;
+  border: none;
+  display: flex;
+  font-weight: bold;
+  color: white;
+  font-size: 22px;
+  background: linear-gradient(135deg, darkblue, purple);
+  align-items: center;
+  cursor: pointer;
+  justify-content: center;
+  transition: 1s;
+}
+.cont div form button:hover{
+  box-shadow: 0 0 16px blueviolet;
+  scale: 0.9;
+}
+.load {
+  animation: enviar 1s linear infinite;
+  display: none;
+}
+@keyframes enviar {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+.cont div form label {
+  width: 50%;
+  border-radius: 10pt;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  text-align: center;
+  height: 50px;
+  background: linear-gradient(135deg, #2563eb, #3ebdf8);
+  transition: 1s;
+}
+.cont div form label:hover{
+  box-shadow: 0 0 16px skyblue;
+}
+.cont div form label input {
+  display: none;
+}
+@media(max-width:800px){
+ .container h2{
+  font-size: 2rem;
+ } 
+}@media(max-width:700px){
+ .cont {
+  flex-direction: column;
+  min-height:100vh ;
+  padding-block: 2%;
+ }
+ .cont img{
+  width: 80%;
+  height: 50vh;
+ }
+ .cont div{
+  width: 80%;
+  height: 50vh;
+ }
+}@media(max-width:450px){
+  .container h2{
+  font-size: 1.5rem;
+  padding-inline: 1%;
+ } 
+ .cont {
+  flex-direction: column;
+  min-height:100vh ;
+  padding-block: 2%;
+ }
+ .cont img{
+  width: 100%;
+  height:60vh;
+ }
+ .cont div form label{
+  font-size: 12px;
+ }
+ .cont div{
+  width: 100%;
+  height: 50vh;
+ }
+}
